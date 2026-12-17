@@ -1,0 +1,95 @@
+﻿# Auxiliar de persistencia USB para Navaja Asturiana.
+# Se copia a ProgramData con extensión .ps1 y se ejecuta como SYSTEM.
+
+$BasePath = Join-Path $env:ProgramData 'AsturianKnife\usb_storage'
+$ConfigPath = Join-Path $BasePath 'usb_storage_config.json'
+$LogPath = Join-Path $BasePath 'usb_storage_persistence.log'
+
+function Write-Log {
+    param(
+        [string]$Mensaje,
+        [string]$Nivel = 'INFO'
+    )
+
+    $fecha = Get-Date -Format 'yyyy-MM-dd HH:mm:ss'
+    "$fecha [$Nivel] $Mensaje" |
+        Out-File -FilePath $LogPath -Append -Encoding UTF8
+}
+
+try {
+    if (-not (Test-Path $ConfigPath)) {
+        Write-Log 'No se encuentra el archivo de configuración.' 'ERROR'
+        exit 1
+    }
+
+    $config = Get-Content -Path $ConfigPath -Raw -Encoding UTF8 |
+        ConvertFrom-Json
+
+    foreach ($servicio in $config.Services) {
+        $rutaServicio = "HKLM:\SYSTEM\CurrentControlSet\Services\$servicio"
+
+        try {
+            if (Test-Path $rutaServicio) {
+                Set-ItemProperty `
+                    -Path $rutaServicio `
+                    -Name 'Start' `
+                    -Value 4 `
+                    -Type DWord `
+                    -ErrorAction Stop
+
+                Write-Log "Servicio bloqueado: $servicio"
+            } else {
+                Write-Log "Servicio no presente: $servicio" 'WARN'
+            }
+        } catch {
+            Write-Log "Error con servicio $servicio : $_" 'ERROR'
+        }
+    }
+
+    if ($config.DenyAll) {
+        try {
+            $ruta = 'HKLM:\SOFTWARE\Policies\Microsoft\Windows\RemovableStorageDevices'
+
+            if (-not (Test-Path $ruta)) {
+                New-Item -Path $ruta -Force | Out-Null
+            }
+
+            Set-ItemProperty `
+                -Path $ruta `
+                -Name 'DenyAll' `
+                -Value 1 `
+                -Type DWord `
+                -ErrorAction Stop
+
+            Write-Log 'DenyAll aplicado.'
+        } catch {
+            Write-Log "Error aplicando DenyAll: $_" 'ERROR'
+        }
+    }
+
+    if ($config.DisableAutoRun) {
+        try {
+            $ruta = 'HKLM:\SOFTWARE\Microsoft\Windows\CurrentVersion\Policies\Explorer'
+
+            if (-not (Test-Path $ruta)) {
+                New-Item -Path $ruta -Force | Out-Null
+            }
+
+            Set-ItemProperty `
+                -Path $ruta `
+                -Name 'NoDriveTypeAutoRun' `
+                -Value 255 `
+                -Type DWord `
+                -ErrorAction Stop
+
+            Write-Log 'NoDriveTypeAutoRun aplicado.'
+        } catch {
+            Write-Log "Error aplicando NoDriveTypeAutoRun: $_" 'ERROR'
+        }
+    }
+
+    Write-Log 'Ejecución finalizada.'
+} catch {
+    Write-Log "Error general: $_" 'ERROR'
+    exit 1
+}
