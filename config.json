@@ -1,0 +1,12 @@
+{
+    "NombreTaller": "Mi Taller",
+    "Titulo": "Navaja Asturiana",
+    "Telefono": "",
+    "Direccion": "",
+    "Logo": "",
+    "Tecnico": "",
+    "FormatoNombre": "{FECHAHORA}_{HOST}",
+    "Separadores": true,
+    "CierreConsolaSegundos": 8,
+    "EventosMaximo": 3000
+}

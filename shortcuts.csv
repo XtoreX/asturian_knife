@@ -1,0 +1,50 @@
+﻿Categoria;Nombre;Comando;Argumentos;Admin;MinBuild;NoHome;Descripcion
+Diagnóstico;Visor de eventos;eventvwr.msc;;NO;;NO;Registros de Windows y aplicaciones
+Diagnóstico;Monitor de confiabilidad;perfmon.exe;/rel;NO;;NO;Historial de fallos y cambios
+Diagnóstico;Monitor de recursos;resmon.exe;;NO;;NO;CPU, memoria, disco y red en vivo
+Diagnóstico;Monitor de rendimiento;perfmon.msc;;NO;;NO;Contadores de rendimiento
+Diagnóstico;Administrador de tareas;taskmgr.exe;;NO;;NO;Procesos y rendimiento
+Diagnóstico;Información del sistema;msinfo32.exe;;NO;;NO;Inventario detallado
+Diagnóstico;Diagnóstico de DirectX;dxdiag.exe;;NO;;NO;Vídeo y sonido
+Diagnóstico;Diagnóstico de memoria;mdsched.exe;;SI;;NO;Prueba de RAM (requiere reiniciar)
+Hardware y discos;Administrador de dispositivos;devmgmt.msc;;SI;;NO;Hardware y controladores
+Hardware y discos;Administración de discos;diskmgmt.msc;;SI;;NO;Particiones y volúmenes
+Hardware y discos;Optimizar unidades;dfrgui.exe;;SI;;NO;Desfragmentación y TRIM
+Hardware y discos;Liberador de espacio;cleanmgr.exe;;NO;;NO;Limpieza de archivos
+Hardware y discos;Administración de equipos;compmgmt.msc;;SI;;NO;Consola de administración general
+Hardware y discos;Opciones de energía;powercfg.cpl;;NO;;NO;Planes de energía
+Hardware y discos;Dispositivos e impresoras;explorer.exe;shell:::{A8A91A66-3A7D-4424-8D24-04E180695C7A};NO;;NO;Vista clásica (puede abrir Configuración)
+Hardware y discos;Administración de impresión;printmanagement.msc;;SI;;SI;Colas, controladores y puertos
+Hardware y discos;Sonido;mmsys.cpl;;NO;;NO;Dispositivos de audio
+Red;Conexiones de red;ncpa.cpl;;NO;;NO;Adaptadores de red
+Red;Centro de redes;control.exe;/name Microsoft.NetworkAndSharingCenter;NO;;NO;Centro de redes y recursos compartidos
+Red;Estado de red;ms-settings:network-status;;NO;10240;NO;Página de Configuración
+Red;Firewall avanzado;wf.msc;;SI;;NO;Reglas de entrada y salida
+Red;Opciones de Internet;inetcpl.cpl;;NO;;NO;Proxy, certificados y zonas
+Red;Carpetas compartidas;fsmgmt.msc;;SI;;NO;Recursos, sesiones y archivos abiertos
+Usuarios y seguridad;Cuentas de usuario;netplwiz.exe;;SI;;NO;Gestión de cuentas
+Usuarios y seguridad;Usuarios y grupos locales;lusrmgr.msc;;SI;;SI;Consola de usuarios locales
+Usuarios y seguridad;Administrador de credenciales;control.exe;/name Microsoft.CredentialManager;NO;;NO;Credenciales guardadas
+Usuarios y seguridad;Certificados del usuario;certmgr.msc;;NO;;NO;Almacén del usuario actual
+Usuarios y seguridad;Certificados del equipo;certlm.msc;;SI;9200;NO;Almacén del equipo local
+Usuarios y seguridad;Directiva de grupo local;gpedit.msc;;SI;;SI;Editor de directivas
+Usuarios y seguridad;Directiva de seguridad local;secpol.msc;;SI;;SI;Directivas de seguridad
+Usuarios y seguridad;Control de cuentas (UAC);UserAccountControlSettings.exe;;NO;;NO;Nivel de avisos
+Usuarios y seguridad;Seguridad de Windows;windowsdefender:;;NO;15063;NO;Antivirus y protección
+Arranque y programas;Configuración del sistema;msconfig.exe;;SI;;NO;Arranque y servicios
+Arranque y programas;Servicios;services.msc;;SI;;NO;Servicios de Windows
+Arranque y programas;Programador de tareas;taskschd.msc;;SI;;NO;Tareas programadas
+Arranque y programas;Programas y características;appwiz.cpl;;NO;;NO;Desinstalar programas
+Arranque y programas;Características de Windows;OptionalFeatures.exe;;SI;;NO;Activar o desactivar componentes
+Arranque y programas;Inicio del usuario;explorer.exe;shell:startup;NO;;NO;Carpeta de inicio del usuario actual
+Arranque y programas;Inicio común;explorer.exe;"""shell:common startup""";NO;;NO;Carpeta de inicio de todos los usuarios
+Arranque y programas;Carpeta Enviar a;explorer.exe;shell:sendto;NO;;NO;Menú Enviar a
+Reparación y mantenimiento;Restaurar sistema;rstrui.exe;;SI;;NO;Volver a un punto de restauración
+Reparación y mantenimiento;Protección del sistema;SystemPropertiesProtection.exe;;SI;;NO;Puntos de restauración
+Reparación y mantenimiento;Propiedades avanzadas;SystemPropertiesAdvanced.exe;;SI;;NO;Rendimiento, perfiles y arranque
+Reparación y mantenimiento;Variables de entorno;rundll32.exe;sysdm.cpl,EditEnvironmentVariables;NO;;NO;Variables del usuario actual
+Reparación y mantenimiento;Windows Update;ms-settings:windowsupdate;;NO;10240;NO;Actualizaciones
+Reparación y mantenimiento;Editor del Registro;regedit.exe;;SI;;NO;Registro de Windows
+Reparación y mantenimiento;Símbolo del sistema;cmd.exe;;NO;;NO;Consola CMD
+Reparación y mantenimiento;PowerShell;powershell.exe;;NO;;NO;Consola de PowerShell
+Reparación y mantenimiento;Todas las tareas (Modo Dios);explorer.exe;shell:::{ED7BA470-8E54-465E-825C-99712043E01C};NO;;NO;Lista completa de tareas del Panel de Control

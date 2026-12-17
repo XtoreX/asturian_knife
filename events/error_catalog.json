@@ -1,0 +1,146 @@
+﻿[
+  {
+    "Id": 1,
+    "Provider": "Seagate Scheduler",
+    "Categoria": "Software / Backups",
+    "Descripcion": "Fallo al ejecutar tarea programada de Seagate.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://seagate.com",
+    "FixFile": "fixes\\1_Seagate_Scheduler.ps1"
+  },
+  {
+    "Id": 12,
+    "Provider": "VBoxNetLwf",
+    "Categoria": "Virtualización / Red",
+    "Descripcion": "Error interno en el driver de red de VirtualBox.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://virtualbox.org",
+    "FixFile": "fixes\\12_VBoxNetLwf.ps1"
+  },
+  {
+    "Id": 20,
+    "Provider": "Microsoft-Windows-WindowsUpdateClient",
+    "Categoria": "Actualizaciones",
+    "Descripcion": "Fallo al instalar una actualización de Windows o controlador.",
+    "SeveridadInterna": "Media",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\20_Microsoft-Windows-WindowsUpdateClient.ps1"
+  },
+  {
+    "Id": 41,
+    "Provider": "Microsoft-Windows-Kernel-Power",
+    "Categoria": "Hardware / Energía",
+    "Descripcion": "Reinicio inesperado o corte de corriente.",
+    "SeveridadInterna": "Alta",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\41_Microsoft-Windows-Kernel-Power.ps1"
+  },
+  {
+    "Id": 124,
+    "Provider": "Microsoft-Windows-Kernel-Boot",
+    "Categoria": "Arranque / Seguridad",
+    "Descripcion": "Error al comprobar la directiva de arranque (Secure Boot / VBS).",
+    "SeveridadInterna": "Media",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\124_Microsoft-Windows-Kernel-Boot.ps1"
+  },
+  {
+    "Id": 131,
+    "Provider": "Microsoft-Windows-DeviceSetupManager",
+    "Categoria": "Dispositivos / Metadatos",
+    "Descripcion": "Fallo al descargar metadatos de dispositivos desde los servidores de Microsoft.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\131_Microsoft-Windows-DeviceSetupManager.ps1"
+  },
+  {
+    "Id": 447,
+    "Provider": "ESENT",
+    "Categoria": "Base de Datos / Sistema (SRUDB)",
+    "Descripcion": "Corrupción en la base de datos de uso de recursos del sistema (SRUDB.dat).",
+    "SeveridadInterna": "Media",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\447_ESENT.ps1"
+  },
+  {
+    "Id": 1020,
+    "Provider": "EvntAgnt",
+    "Categoria": "Monitorización SNMP",
+    "Descripcion": "Agente SNMP no pudo leer parámetros de configuración en el Registro.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\1020_EvntAgnt.ps1"
+  },
+  {
+    "Id": 1500,
+    "Provider": "SNMP",
+    "Categoria": "Monitorización SNMP",
+    "Descripcion": "El servicio SNMP detectó un error interno o al detenerse.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\1500_SNMP.ps1"
+  },
+  {
+    "Id": 1801,
+    "Provider": "Microsoft-Windows-TPM-WMI",
+    "Categoria": "Arranque / Seguridad",
+    "Descripcion": "Certificados o claves de arranque seguro (Secure Boot CA) pendientes de actualización.",
+    "SeveridadInterna": "Media",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\1801_Microsoft-Windows-TPM-WMI.ps1"
+  },
+  {
+    "Id": 2019,
+    "Provider": "EvntAgnt",
+    "Categoria": "Monitorización SNMP",
+    "Descripcion": "El agente de extensión de eventos SNMP encontró un error de lectura/puntero.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\2019_EvntAgnt.ps1"
+  },
+  {
+    "Id": 3005,
+    "Provider": "EvntAgnt",
+    "Categoria": "Monitorización SNMP",
+    "Descripcion": "Error del agente SNMP al posicionarse al final del registro de eventos.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\3005_EvntAgnt.ps1"
+  },
+  {
+    "Id": 7000,
+    "Provider": "Service Control Manager",
+    "Categoria": "Servicios",
+    "Descripcion": "Un servicio no pudo iniciarse.",
+    "SeveridadInterna": "Media",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\7000_Service_Control_Manager.ps1"
+  },
+  {
+    "Id": 10016,
+    "Provider": "Microsoft-Windows-DistributedCOM",
+    "Categoria": "Permisos DCOM (Ignorable)",
+    "Descripcion": "Error habitual de permisos DCOM; suele ser benigno.",
+    "SeveridadInterna": "Baja",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\10016_Microsoft-Windows-DistributedCOM.ps1"
+  },
+  {
+    "Id": 17204,
+    "Provider": "MSSQL$SQLEXPRESS",
+    "Categoria": "Base de Datos / SQL",
+    "Descripcion": "SQL Express no pudo abrir un archivo de base de datos (.mdf/.ndf).",
+    "SeveridadInterna": "Alta",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\17204_MSSQL_SQLEXPRESS.ps1"
+  },
+  {
+    "Id": 17207,
+    "Provider": "MSSQL$SQLEXPRESS",
+    "Categoria": "Base de Datos / SQL",
+    "Descripcion": "SQL Express falló al iniciar archivos de registro de transacciones (.ldf).",
+    "SeveridadInterna": "Alta",
+    "DocUrl": "https://microsoft.com",
+    "FixFile": "fixes\\17207_MSSQL_SQLEXPRESS.ps1"
+  }
+]
