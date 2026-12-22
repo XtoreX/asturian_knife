@@ -1,45 +1,49 @@
-## FilosofÌa del proyecto y contribuciones
+<p align="center">
+  <img src="images/github_banner_asturian_knife.png" alt="Navaja Asturiana" width="800">
+</p>
 
-Navaja Asturiana es un proyecto de software libre, desarrollado con la intenciÛn de compartir herramientas, conocimientos y soluciones pr·cticas entre tÈcnicos de sistemas Windows.
+## Filosof√≠a del proyecto y contribuciones
 
-Su filosofÌa se basa en la colaboraciÛn, la transparencia y el respeto por la libertad de los usuarios.
+Navaja Asturiana es un proyecto de software libre, desarrollado con la intenci√≥n de compartir herramientas, conocimientos y soluciones pr√°cticas entre t√©cnicos de sistemas Windows.
+
+Su filosof√≠a se basa en la colaboraci√≥n, la transparencia y el respeto por la libertad de los usuarios.
 
 ### Libertad del software
 
-El cÛdigo fuente de Navaja Asturiana se distribuye bajo la licencia GNU General Public License, versiÛn 3 o cualquier versiÛn posterior (GPL-3.0-or-later).
+El c√≥digo fuente de Navaja Asturiana se distribuye bajo la licencia GNU General Public License, versi√≥n 3 o cualquier versi√≥n posterior (GPL-3.0-or-later).
 
 Cualquier persona puede utilizar, estudiar, modificar y distribuir el proyecto, tanto en su forma original como en versiones modificadas, siempre que respete las condiciones de la licencia.
 
-Las versiones derivadas distribuidas deber·n preservar las libertades de sus usuarios y cumplir las obligaciones de la GPL.
+Las versiones derivadas distribuidas deber√°n preservar las libertades de sus usuarios y cumplir las obligaciones de la GPL.
 
 ### Contribuciones
 
-Toda contribuciÛn al proyecto deber· respetar su filosofÌa de software libre.
+Toda contribuci√≥n al proyecto deber√° respetar su filosof√≠a de software libre.
 
-Las aportaciones de cÛdigo, scripts, correcciones, herramientas, documentaciÛn y dem·s componentes destinados a integrarse en Navaja Asturiana deber·n poder distribuirse bajo la GPL-3.0-or-later, salvo que se indique expresamente una licencia compatible y se autorice su integraciÛn.
+Las aportaciones de c√≥digo, scripts, correcciones, herramientas, documentaci√≥n y dem√°s componentes destinados a integrarse en Navaja Asturiana deber√°n poder distribuirse bajo la GPL-3.0-or-later, salvo que se indique expresamente una licencia compatible y se autorice su integraci√≥n.
 
-Al enviar una contribuciÛn, su autor conserva sus derechos de autor sobre la aportaciÛn y concede los permisos necesarios para que esta pueda incorporarse, distribuirse y modificarse conforme a la licencia del proyecto.
+Al enviar una contribuci√≥n, su autor conserva sus derechos de autor sobre la aportaci√≥n y concede los permisos necesarios para que esta pueda incorporarse, distribuirse y modificarse conforme a la licencia del proyecto.
 
-Se procurar· mantener el reconocimiento de los autores originales de las contribuciones, siempre que resulte razonable.
+Se procurar√° mantener el reconocimiento de los autores originales de las contribuciones, siempre que resulte razonable.
 
-No se admitir·n contribuciones cuya licencia, procedencia o condiciones de uso impidan su distribuciÛn conforme a la filosofÌa del proyecto.
+No se admitir√°n contribuciones cuya licencia, procedencia o condiciones de uso impidan su distribuci√≥n conforme a la filosof√≠a del proyecto.
 
 ### Herramientas y componentes externos
 
-Las herramientas externas, dependencias, scripts y recursos de terceros conservar·n sus respectivas licencias y condiciones de uso.
+Las herramientas externas, dependencias, scripts y recursos de terceros conservar√°n sus respectivas licencias y condiciones de uso.
 
-Su inclusiÛn o integraciÛn en Navaja Asturiana no implica que sus autores hayan cedido sus derechos ni que dichos componentes pasen autom·ticamente a estar licenciados bajo la GPL.
+Su inclusi√≥n o integraci√≥n en Navaja Asturiana no implica que sus autores hayan cedido sus derechos ni que dichos componentes pasen autom√°ticamente a estar licenciados bajo la GPL.
 
-### Recursos gr·ficos
+### Recursos gr√°ficos
 
-Los iconos, ilustraciones, logotipos y dem·s recursos gr·ficos originales del proyecto se distribuir·n bajo una licencia Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), salvo que se indique otra licencia.
+Los iconos, ilustraciones, logotipos y dem√°s recursos gr√°ficos originales del proyecto se distribuir√°n bajo una licencia Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0), salvo que se indique otra licencia.
 
-Se permite su utilizaciÛn, modificaciÛn y redistribuciÛn, incluso con fines comerciales, siempre que se reconozca la autorÌa y las obras derivadas se distribuyan bajo la misma licencia.
+Se permite su utilizaci√≥n, modificaci√≥n y redistribuci√≥n, incluso con fines comerciales, siempre que se reconozca la autor√≠a y las obras derivadas se distribuyan bajo la misma licencia.
 
-### EspÌritu comunitario
+### Esp√≠ritu comunitario
 
-Navaja Asturiana pretende ser una herramienta en constante evoluciÛn, enriquecida por la experiencia de tÈcnicos de distintos entornos y necesidades.
+Navaja Asturiana pretende ser una herramienta en constante evoluci√≥n, enriquecida por la experiencia de t√©cnicos de distintos entornos y necesidades.
 
 Se anima a compartir soluciones, mejoras, correcciones y nuevas funcionalidades.
 
-El objetivo no es crear un producto cerrado, sino una herramienta com˙n que pueda crecer y mejorar gracias a la colaboraciÛn de sus usuarios.
+El objetivo no es crear un producto cerrado, sino una herramienta com√∫n que pueda crecer y mejorar gracias a la colaboraci√≥n de sus usuarios.
