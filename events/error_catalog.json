@@ -6,7 +6,7 @@
     "Descripcion": "Fallo al ejecutar tarea programada de Seagate.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://seagate.com",
-    "FixFile": "fixes\\1_Seagate_Scheduler.ps1"
+    "FixFile": ""
   },
   {
     "Id": 12,
@@ -15,7 +15,7 @@
     "Descripcion": "Error interno en el driver de red de VirtualBox.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://virtualbox.org",
-    "FixFile": "fixes\\12_VBoxNetLwf.ps1"
+    "FixFile": ""
   },
   {
     "Id": 20,
@@ -24,7 +24,7 @@
     "Descripcion": "Fallo al instalar una actualización de Windows o controlador.",
     "SeveridadInterna": "Media",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\20_Microsoft-Windows-WindowsUpdateClient.ps1"
+    "FixFile": ""
   },
   {
     "Id": 41,
@@ -33,7 +33,7 @@
     "Descripcion": "Reinicio inesperado o corte de corriente.",
     "SeveridadInterna": "Alta",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\41_Microsoft-Windows-Kernel-Power.ps1"
+    "FixFile": ""
   },
   {
     "Id": 124,
@@ -42,7 +42,7 @@
     "Descripcion": "Error al comprobar la directiva de arranque (Secure Boot / VBS).",
     "SeveridadInterna": "Media",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\124_Microsoft-Windows-Kernel-Boot.ps1"
+    "FixFile": ""
   },
   {
     "Id": 131,
@@ -69,7 +69,7 @@
     "Descripcion": "Agente SNMP no pudo leer parámetros de configuración en el Registro.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\1020_EvntAgnt.ps1"
+    "FixFile": ""
   },
   {
     "Id": 1500,
@@ -78,7 +78,7 @@
     "Descripcion": "El servicio SNMP detectó un error interno o al detenerse.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\1500_SNMP.ps1"
+    "FixFile": ""
   },
   {
     "Id": 1801,
@@ -87,7 +87,7 @@
     "Descripcion": "Certificados o claves de arranque seguro (Secure Boot CA) pendientes de actualización.",
     "SeveridadInterna": "Media",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\1801_Microsoft-Windows-TPM-WMI.ps1"
+    "FixFile": ""
   },
   {
     "Id": 2019,
@@ -96,7 +96,7 @@
     "Descripcion": "El agente de extensión de eventos SNMP encontró un error de lectura/puntero.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\2019_EvntAgnt.ps1"
+    "FixFile": ""
   },
   {
     "Id": 3005,
@@ -105,7 +105,7 @@
     "Descripcion": "Error del agente SNMP al posicionarse al final del registro de eventos.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\3005_EvntAgnt.ps1"
+    "FixFile": ""
   },
   {
     "Id": 7000,
@@ -114,7 +114,7 @@
     "Descripcion": "Un servicio no pudo iniciarse.",
     "SeveridadInterna": "Media",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\7000_Service_Control_Manager.ps1"
+    "FixFile": ""
   },
   {
     "Id": 10016,
@@ -123,7 +123,7 @@
     "Descripcion": "Error habitual de permisos DCOM; suele ser benigno.",
     "SeveridadInterna": "Baja",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\10016_Microsoft-Windows-DistributedCOM.ps1"
+    "FixFile": ""
   },
   {
     "Id": 17204,
@@ -132,7 +132,7 @@
     "Descripcion": "SQL Express no pudo abrir un archivo de base de datos (.mdf/.ndf).",
     "SeveridadInterna": "Alta",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\17204_MSSQL_SQLEXPRESS.ps1"
+    "FixFile": ""
   },
   {
     "Id": 17207,
@@ -141,6 +141,6 @@
     "Descripcion": "SQL Express falló al iniciar archivos de registro de transacciones (.ldf).",
     "SeveridadInterna": "Alta",
     "DocUrl": "https://microsoft.com",
-    "FixFile": "fixes\\17207_MSSQL_SQLEXPRESS.ps1"
+    "FixFile": ""
   }
 ]
