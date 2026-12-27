@@ -1,11 +1,11 @@
 {
     "Idioma": "auto",
-    "NombreTaller": "Mi Taller",
-    "Titulo": "Navaja Asturiana",
+    "NombreTaller": "",
     "Telefono": "",
     "Direccion": "",
     "Logo": "",
     "Tecnico": "",
+    "Titulo": "Navaja Asturiana",
     "FormatoNombre": "{FECHAHORA}_{HOST}",
     "Separadores": true,
     "CierreConsolaSegundos": 8,
