@@ -1,10 +1,5 @@
 {
     "Idioma": "auto",
-    "NombreTaller": "",
-    "Telefono": "",
-    "Direccion": "",
-    "Logo": "",
-    "Tecnico": "",
     "Titulo": "Navaja Asturiana",
     "FormatoNombre": "{FECHAHORA}_{HOST}",
     "Separadores": true,
