@@ -5,7 +5,7 @@ Add-Type -AssemblyName System.Drawing
 
 function Show-Aviso {
     param([string]$Texto, [string]$Icono = 'Warning')
-    [void][System.Windows.Forms.MessageBox]::Show($Texto, 'Navaja', 'OK', $Icono)
+    [void][System.Windows.Forms.MessageBox]::Show($Texto, 'Navaja Asturiana', 'OK', $Icono)
 }
 
 if ($PSVersionTable.PSVersion -lt [version]'5.1') {
@@ -355,7 +355,7 @@ try {
     foreach ($modulo in '_common', 'actions', 'drivers', 'reports', 'events', 'tweaks', 'cleanup') {
         . (Join-Path $Base "modules\$modulo.ps1")
     }
-    Write-Registro "Navaja abierta ($modo)"
+    Write-Registro "Navaja Asturiana abierta ($modo)"
 
     # --- Botones ---
     New-BotonApartado 'Informe del equipo' { Show-InformeEquipo }
@@ -431,6 +431,6 @@ try {
     $form.Dispose()
 }
 catch {
-    Show-Aviso "Error en Navaja:`r`n$($_.Exception.Message)`r`n`r`n$($_.InvocationInfo.PositionMessage)" 'Error'
+    Show-Aviso "Error en Navaja Asturiana:`r`n$($_.Exception.Message)`r`n`r`n$($_.InvocationInfo.PositionMessage)" 'Error'
     exit 1
 }
