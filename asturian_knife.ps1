@@ -1,4 +1,4 @@
-﻿# Navaja: caja de herramientas técnica portátil (Windows PowerShell 5.1)
+﻿# Navaja Asturiana : caja de herramientas técnica portátil (Windows PowerShell 5.1)
 
 Add-Type -AssemblyName System.Windows.Forms
 Add-Type -AssemblyName System.Drawing
